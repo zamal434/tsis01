@@ -4,7 +4,7 @@
 **Student ID:** 24B032139
 **Subdomain:** 24B032139.freedev.app  
 **Hosting:** InfinityFree (free)  
-**Repository:** https://github.com/zamal434/tsis1.git 
+**Repository:** https://github.com/zamal434/tsis01-website.git 
 **Date:** 30.11.2026
 
 ---
