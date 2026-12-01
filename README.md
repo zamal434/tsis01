@@ -42,23 +42,22 @@ No backend, no database, no paid services — as required by the assignment.
 ---
 
 ## 3. Repository Structure
+
+```text
 tsis01-website/
 ├── README.md
 ├── docs/
-│ ├── requirements.md
-│ ├── content-inventory.md
-│ ├── design.md
-│ ├── testing.md
-│ └── evidence/
+│   ├── requirements.md
+│   ├── content-inventory.md
+│   ├── design.md
+│   ├── testing.md
+│   └── evidence/
 └── site/
-├── index.html
-├── style.css
-├── script.js
-└── assets/
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    └── assets/
 
-text
-
----
 
 ## 4. Assignment Tasks Mapping
 
