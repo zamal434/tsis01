@@ -57,7 +57,7 @@ tsis01-website/
     ├── style.css
     ├── script.js
     └── assets/
-
+```
 
 ## 4. Assignment Tasks Mapping
 
