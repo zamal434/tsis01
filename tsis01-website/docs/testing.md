@@ -1,10 +1,10 @@
 # T6 — Testing, Security and Quality Improvement
 
-**Student:** [Ваше Имя Фамилия]  
-**Student ID:** [ваш ID]  
-**Date:** [дата]  
-**Live site:** [https://вашID.freedev.app](https://вашID.freedev.app)  
-**Repository:** [https://github.com/вашusername/tsis01](https://github.com/вашusername/tsis01)
+**Student:** Kalysh Gulzhamal
+**Student ID:** 24B032139
+**Date:** 01.12.2026
+**Live site:** https://24B032139.freedev.app
+**Repository:** https://github.com/tsis01-website
 
 ---
 
