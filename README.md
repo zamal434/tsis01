@@ -5,7 +5,7 @@
 **Course:** Software Engineering  
 **Assignment:** Teacher Supervised Individual Study #01  
 
-**Live site:** https://24B032139.freedev.app  
+**Live site:** [https://24b032139.freedev.app](https://24b032139.freedev.app)
 **Repository:** https://github.com/zamal434/tsis01-website
 ---
 
