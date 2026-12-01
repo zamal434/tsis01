@@ -42,3 +42,49 @@ No backend, no database, no paid services — as required by the assignment.
 ---
 
 ## 3. Repository Structure
+tsis01-website/
+├── README.md
+├── docs/
+│ ├── requirements.md
+│ ├── content-inventory.md
+│ ├── design.md
+│ ├── testing.md
+│ └── evidence/
+└── site/
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+
+text
+
+---
+
+## 4. Assignment Tasks Mapping
+
+| Task | Description | Where to find |
+|---|---|---|
+| **T1** | Requirements baseline and Agile plan | `docs/requirements.md` |
+| **T2** | Content, privacy and ethical review | `docs/content-inventory.md` |
+| **T3** | Software design and UML models | `docs/design.md` |
+| **T4** | Vibe-coded implementation | `site/index.html`, `style.css`, `script.js` |
+| **T5** | Multilingual and accessible experience | `site/script.js` + `docs/testing.md` |
+| **T6** | Testing, security and quality improvement | `docs/testing.md` |
+| **T7** | Repository, AI workflow and agentic code review | `README.md` + `docs/ai-review.md` |
+| **T8** | Deployment, launch evidence and reflection | `docs/reflection.md` + `docs/evidence/` |
+
+---
+
+## 5. Privacy and Ethics
+
+- No phone number, home address, IIN, grades or private documents are published.
+- All photos are either mine or used with permission / open license.
+- External resources are credited (Bootstrap, Bootstrap Icons — MIT license).
+- Full content inventory and privacy classification — in `docs/content-inventory.md`.
+
+---
+
+## 6. Contact
+
+- **Email:** gulzamal434@gmail.com
+- **GitHub:** https://github.com/zamal434 
