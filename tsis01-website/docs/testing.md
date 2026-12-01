@@ -4,7 +4,7 @@
 **Student ID:** 24B032139
 **Date:** 01.12.2026
 **Live site:** https://24B032139.freedev.app
-**Repository:** https://github.com/tsis01-website
+**Repository:** https://github.com/zamal434/tsis01-website
 
 ---
 
