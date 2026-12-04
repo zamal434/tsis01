@@ -1,7 +1,7 @@
 # Content Inventory, Privacy and Ethics
 
-**Student:** [Ваше Имя]  
-**Date:** [дата]
+**Student:** Kalysh Gulzhamal
+**Date:** 04.12.2026  
 
 ## 1. Content Inventory (KZ / RU / EN)
 
