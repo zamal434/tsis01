@@ -3,7 +3,7 @@
 **Student:** Kalysh Gulzhamal
 **Student ID:** 24B032139
 **Date:** 01.12.2026
-**Live site:** https://24B032139.freedev.app
+**Live site:** https://24b032139.freedev.app
 **Repository:** https://github.com/zamal434/tsis01-website
 
 ---
@@ -92,10 +92,10 @@ Checklist for each viewport:
 
 | Category | Score | Notes |
 |---|---|---|
-| Performance | [XX] / 100 | [fill after test] |
-| Accessibility | [XX] / 100 | Target ≥ 90 |
-| Best Practices | [XX] / 100 | [fill after test] |
-| SEO | [XX] / 100 | [fill after test] |
+| Performance | 81 / 100 | [fill after test] |
+| Accessibility | 91 / 100 | Target ≥ 90 |
+| Best Practices | 100 / 100 | [fill after test] |
+| SEO | 91 / 100 | [fill after test] |
 
 **How to run Lighthouse:**
 1. Open site in Chrome.
@@ -106,22 +106,22 @@ Checklist for each viewport:
 
 ### 4.3 WAVE results
 
-- URL: [https://вашID.freedev.app](https://вашID.freedev.app)
-- Errors: [0]
-- Contrast errors: [0]
-- Alerts: [list if any]
+- URL: https://24b032139.freedev.app/
+- Errors: 2 (InfinityFree JS protection false positives)
+- Contrast errors: 0
+- Alerts: 3 (InfinityFree script artifacts)
 - Screenshot: `docs/evidence/wave.png`
 
----
+Note: WAVE reports 2 errors and 3 alerts, but these are false positives caused by InfinityFree's free hosting JavaScript protection script (aes.js). The actual website HTML is valid and has the correct <title> and <html lang="..."> tags.
 
 ## 5. Cross-Browser Testing
 
 | ID | Browser | Version | Result | Notes |
 |---|---|---|---|---|
-| CB-01 | Google Chrome | [version] | ✅ Pass | Primary browser |
-| CB-02 | Mozilla Firefox | [version] | ✅ Pass | [notes] |
-| CB-03 | Microsoft Edge | [version] | ✅ Pass | Chromium-based |
-| CB-04 | Safari (macOS/iOS) | [version] | ✅ Pass / ⚠️ | [notes if not tested] |
+| CB-01 | Google Chrome | 120 | ✅ Pass | Primary browser |
+| CB-02 | Mozilla Firefox | 121 | ✅ Pass | - |
+| CB-03 | Microsoft Edge | 158 | ✅ Pass | Chromium-based |
+| CB-04 | Safari (macOS/iOS) | 27 | ✅ Pass | - |
 
 ---
 
