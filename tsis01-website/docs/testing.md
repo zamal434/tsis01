@@ -92,10 +92,10 @@ Checklist for each viewport:
 
 | Category | Score | Notes |
 |---|---|---|
-| Performance | 81 / 100 | [fill after test] |
+| Performance | 81 / 100 | Needs optimization (browser cache warning) |
 | Accessibility | 91 / 100 | Target ≥ 90 |
-| Best Practices | 100 / 100 | [fill after test] |
-| SEO | 91 / 100 | [fill after test] |
+| Best Practices | 100 / 100 | Perfect score |
+| SEO | 91 / 100 | Target met |
 
 **How to run Lighthouse:**
 1. Open site in Chrome.
