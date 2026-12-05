@@ -21,7 +21,7 @@ const translations = {
     edu_school: "Previous School",
     edu_school_desc: "Amangeldi Imanov average school.",
     ach_title: "Achievements",
-    ach_1: "Olympiad Winner",
+    ach_1: "Course Project Participant",
     ach_1_desc: "Course Project Participant — Took part in a team course project on web development.",
     ach_2: "Programming Project",
     ach_2_desc: "Personal Website Project — Designed and built this personal website as part of a software engineering course.",
@@ -68,7 +68,7 @@ const translations = {
     edu_school: "Предыдущая школа",
     edu_school_desc: "Средняя школа Амангелды Иманов",
     ach_title: "Достижения",
-    ach_1: "Победитель олимпиады",
+    ach_1: "Участник курсового проекта",
     ach_1_desc: "Участник курсового проекта — принимал участие в командном курсовом проекте по веб-разработке.",
     ach_2: "Проект по программированию",
     ach_2_desc: "Проект «Личный веб-сайт» — разработал и создал этот личный сайт в рамках курса по программной инженерии.",
@@ -103,7 +103,7 @@ const translations = {
     nav_extra: "Сыныптан тыс",
     nav_future: "Жоспарлар",
     nav_contacts: "Байланыс",
-    hero_name: "Сіздің атыңыз",
+    hero_name: "Қалыш Гүлжамал",
     hero_major: "КБТУ-да Information Systems студенті",
     hero_desc: "Жеке сайтыма қош келдіңіз. Мұнда білімім, жетістіктерім және жоспарларым туралы біле аласыз.",
     hero_btn: "Байланысу",
@@ -115,7 +115,7 @@ const translations = {
     edu_school: "Бұрынғы мектеп",
     edu_school_desc: "Амангелді Иманов орта мектеп",
     ach_title: "Жетістіктер",
-    ach_1: "Олимпиада жеңімпазы",
+    ach_1: "Курстық жоба қатысушысы",
     ach_1_desc: "Курстық жоба қатысушысы — веб-әзірлеу бойынша топтық курстық жобаға қатысты.",
     ach_2: "Бағдарламалау жобасы",
     ach_2_desc: "«Жеке веб-сайт» жобасы — мен бұл жеке веб-сайтты бағдарламалық қамтамасыз ету инженериясы курсы аясында әзірлеп, жасап шығардым.",
@@ -151,7 +151,7 @@ function setLanguage(lang) {
       el.textContent = translations[lang][key];
     }
   });
-  document.documentElement.lang = lang;
+  document.documentElement.lang = (lang === 'kz') ? 'kk' : lang;
   localStorage.setItem('lang', lang);
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
