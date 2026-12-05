@@ -2,9 +2,9 @@
 
 **Student:** Kalysh Gulzhamal
 **Student ID:** 24B032139
-**Subdomain:** 24B032139.freedev.app  
+**Subdomain:** 24b032139.freedev.app  
 **Hosting:** InfinityFree (free)  
-**Repository:** https://github.com/zamal434/tsis01-website.git 
+**Repository:** https://github.com/zamal434/tsis01-website
 **Date:** 30.11.2026
 
 ---
@@ -37,7 +37,7 @@
 - Хостинг: **InfinityFree**, бесплатный субдомен `24B032139.freedev.app`.
 - CSS-фреймворк: **Bootstrap 5** (разрешён).
 - Обязательные языки: **KZ, RU, EN**.
-- Срок: [дата дедлайна].
+- Срок: 15.12.2026.
 - Работа индивидуальная, без копирования.
 
 ## 6. Risks
